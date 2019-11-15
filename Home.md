@@ -1,1 +1,9 @@
-Welcome to the Object-Oriented-Design wiki!
+WELCOME to the Object-Oriented-Design wiki!
+
+메소드 정리할 때 명시했으면 하는 것
+1. 해당 메소드가 호출되는 상황
+EX)MOVE() 메소드는 타일을 클릭하거나 다이얼로그 창에서 버튼을 클릭하는 것으로 호출된다
+2. 해당 메소드의 인자
+3. 해당 메소드의 반환값
+4. 해당 메소드의 기능
+EX)MOVE() 메소드는 플레이어 위치를 이동시킨다
