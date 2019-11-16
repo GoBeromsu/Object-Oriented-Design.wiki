@@ -7,3 +7,8 @@
 <br>
 <h3 style="font-weight:bold">몬스터 세부사항(5종류)</h3>
 <h4>-나이트건트</h4>
+health=3<br>
+requireVal=3<br>
+damage=1<br>
+damageType=1<br>
+monsterResult=3<br>
