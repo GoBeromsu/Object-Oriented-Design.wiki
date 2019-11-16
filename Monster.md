@@ -1,4 +1,4 @@
-int health:몬스터의 체력
+int health:몬스터의 체력<br>
 int requireVal:몬스터와 전투 시 몬스터에게 데미지를 입히거나, 몬스터가 플레이어에게 데미지를 입히기 위한 주사위 요구값
 int damage:몬스터가 플레이어에게 주는 데미지
 damageType:데미지 타입. 1->체력, 2->정신력
