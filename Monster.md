@@ -5,5 +5,5 @@ damageType:데미지 타입. 1->체력, 2->정신력<br>
 monsterResult:몬스터와의 전투 승리 시 얻을 수 있는 소지금 보상<br>
 name:몬스터 이름<br>
 <br>
-몬스터 세부사항(5종류)<br>
+<h3 style="font-weight:bold">몬스터 세부사항(5종류)</h3><br>
 -나이트건트
