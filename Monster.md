@@ -6,4 +6,4 @@
 <b>name</b>:몬스터 이름<br>
 <br>
 <h3 style="font-weight:bold">몬스터 세부사항(5종류)</h3><br>
-<h2 style="font-weight:bold;text-indent:3px">-나이트건트</h2>
+<span style="font-weight:bold;text-indent:3px">-나이트건트</span>
