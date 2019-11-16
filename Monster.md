@@ -12,3 +12,27 @@ requireVal=3<br>
 damage=1<br>
 damageType=1<br>
 monsterResult=3<br>
+<h4>-검은 파라오</h4>
+health=1<br>
+requireVal=6<br>
+damage=2<br>
+damageType=2<br>
+monsterResult=5<br>
+<h4>-비야키</h4>
+health=2<br>
+requireVal=2<br>
+damage=1<br>
+damageType=1<br>
+monsterResult=1<br>
+<h4>-구울</h4>
+health=4<br>
+requireVal=4<br>
+damage=2<br>
+damageType=1<br>
+monsterResult=4<br>
+<h4>-옛 것</h4>
+health=5<br>
+requireVal=4<br>
+damage=1<br>
+damageType=2<br>
+monsterResult=5<br>
