@@ -12,8 +12,8 @@ health=9<br>
 requireVal=5<br>
 damage=3<br>
 damageType=1,2<br>
-<h4>-하스터</h4>
-health=10<br>
+<h4>-니알라토텝</h4>
+health=6<br>
 requireVal=6<br>
 damage=3<br>
 damageType=1,2<br>
