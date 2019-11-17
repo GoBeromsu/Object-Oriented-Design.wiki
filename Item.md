@@ -1,8 +1,8 @@
-<b>int p_power</b>:아이템이 추가해 줄 힘<br>
-<b>int p_dex</b>:아이템이 추가해 줄 민첩<br>
-<b>int p_int</b>:아이템이 추가해 줄 지능<br>
-<b>int p_health</b>:아이템이 추가해 줄 체력<br>
-<b>int p_mental</b>:아이템이 추가해 줄 정신력<br>
+<b>int power</b>:아이템이 추가해 줄 힘<br>
+<b>int dex</b>:아이템이 추가해 줄 민첩<br>
+<b>int intel</b>:아이템이 추가해 줄 지능<br>
+<b>int health</b>:아이템이 추가해 줄 체력<br>
+<b>int mental</b>:아이템이 추가해 줄 정신력<br>
 <b>String name</b>:아이템 이름<br>
 <b>int price</b>:아이템 가격<br>
 <br>
