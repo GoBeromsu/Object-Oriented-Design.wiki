@@ -6,7 +6,7 @@
 <b>String name</b>:아이템 이름<br>
 <b>int price</b>:아이템 가격<br>
 <br>
-<h3 style="font-weight:bold">아이템 세부사항(11종류)</h3>
+<h3 style="font-weight:bold">아이템 세부사항(15종류)</h3>
 <nav>
         <ul>
         <li><a href="#엑칼">엑스칼리버</a>
